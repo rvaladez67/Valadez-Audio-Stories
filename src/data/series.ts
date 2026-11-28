@@ -73,7 +73,7 @@ export const series: Series[] = [
     title: "The Twelve Second Thief",
     genres: ["Dystopian Fantasy", "Time Magic", "Family Sacrifice"],
     description:
-      "In a world where debts are paid with years of your life, eighteen-year-old Cael Mercer has only eleven months left. His little sister has until midnight. When the Bank comes to collect her life for their father’s debt, a mysterious System gives Cael one chance to turn back twelve seconds. He saves her—but the time is taken from his mother. The debt still stands, and he cannot reverse time again. Now Cael must uncover the truth behind his family’s ruin before the Bank returns. How do you fight the people who own tomorrow?",
+      "Eighteen-year-old Cael Mercer has eleven months left to live. His little sister has until midnight. When the Bank claims her life for their father’s debt, a mysterious System gives him one chance to turn back twelve seconds. He saves her—but those seconds come from his mother’s life. The debt remains, and his one chance is gone. Now Cael must uncover the truth behind his family’s ruin. In a world where the rich own time, how do you steal back tomorrow?",
     coverImage: "/images/the-twelve-second-thief.png",
     pocketFmUrl:
       "https://pocketfm.com/show/the-twelve-second-thief/a4cf86f872428811e1c03857732da1b09e6e2d48",
