@@ -114,6 +114,28 @@ export default function Home() {
         </section>
       </main>
 
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([
+            {
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: siteConfig.name,
+              url: "https://www.valadezaudiostories.com",
+              description: siteConfig.description,
+              sameAs: [siteConfig.facebookUrl, siteConfig.instagramUrl],
+            },
+            {
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: siteConfig.name,
+              url: "https://www.valadezaudiostories.com",
+            },
+          ]),
+        }}
+      />
+
       <footer className="bg-midnight">
         <div className="mx-auto flex max-w-6xl flex-col items-center gap-5 px-4 py-10 text-center sm:px-6">
           <div className="flex items-center gap-3">

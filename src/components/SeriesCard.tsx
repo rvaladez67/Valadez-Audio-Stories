@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { track } from "@vercel/analytics";
 import type { Series } from "@/data/series";
 
@@ -38,7 +39,9 @@ export function SeriesCard({ series, priority }: { series: Series; priority?: bo
         </ul>
 
         <h3 id={headingId} className="font-display text-3xl font-semibold leading-tight text-champagne">
-          {series.title}
+          <Link href={`/stories/${series.id}`} className="hover:text-gold-bright">
+            {series.title}
+          </Link>
         </h3>
 
         <p className="flex-1 text-base leading-relaxed text-warm-white/85">{series.description}</p>
@@ -56,6 +59,13 @@ export function SeriesCard({ series, priority }: { series: Series; priority?: bo
             <path d="M5 12h14M13 6l6 6-6 6" />
           </svg>
         </a>
+
+        <p className="text-sm">
+          <Link href={`/stories/${series.id}`} className="font-medium text-gold underline-offset-4 hover:text-gold-bright hover:underline">
+            More about {series.title}
+            <span className="sr-only"> ({series.genres[0]} audio drama)</span>
+          </Link>
+        </p>
       </div>
     </article>
   );
