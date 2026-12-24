@@ -88,10 +88,12 @@ export const series: Series[] = [
     title: "The Dead Call 911",
     genres: ["Supernatural Suspense", "Mystery", "Family Drama"],
     description:
-      "Evan Hale answers 911 calls for a living. Then his sister calls. Tessa died three years ago, but she says their mother has eleven minutes to live—and warns him not to let her open the front door. Evan abandons his dispatch station and races into a storm. He cannot reach the house before the deadline. His mother is alone, and a stranger is waiting outside. Evan has spent years wishing he could hear Tessa’s voice again. Now he must decide whether to trust it, guide his mother through a danger he cannot see, and face the possibility that the night Tessa died was only the beginning.",
+      "Evan Hale answers 911 calls for a living. Tonight, the caller is his sister Tessa, who died three years ago. She says their mother has eleven minutes to live and warns him not to let her open the front door. A stranger is waiting outside. Evan races into a storm he can’t outrun, guiding his mother through a danger he can’t see. Can he trust the voice he’s missed for years?",
     coverImage: "/images/the-dead-call-911.png",
     coverAlt:
       "Cover art for The Dead Call 911: a hand holds a cracked phone showing an incoming call from Tessa Hale, with a storm-lit house in the background.",
+    pocketFmUrl:
+      "https://pocketfm.com/show/the-dead-call-911/6a6d44702c7b5748b1a81265dbaaa9481db361bb",
     displayOrder: 3,
     status: "published",
   },
