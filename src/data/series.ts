@@ -10,7 +10,10 @@ export interface Series {
   description: string;
   /** Path under /public. Official artwork only. */
   coverImage: string;
-  pocketFmUrl: string;
+  /** Optional descriptive alt text; defaults to "Official cover art for <title>". */
+  coverAlt?: string;
+  /** Omit until a verified Pocket FM show page exists; the card then shows a non-clickable "Coming Soon" state. */
+  pocketFmUrl?: string;
   displayOrder: number;
   /** Optional small label shown above the card, e.g. "Featured Romance Drama". */
   featuredLabel?: string;
@@ -53,7 +56,7 @@ export const series: Series[] = [
     coverImage: "/images/the-vote-they-feared-v2.png",
     pocketFmUrl:
       "https://pocketfm.com/show/the-vote-they-feared/132e2d777f499374b38eda34fb260d429e996f9b",
-    displayOrder: 3,
+    displayOrder: 6,
     status: "published",
   },
   {
@@ -78,6 +81,18 @@ export const series: Series[] = [
     pocketFmUrl:
       "https://pocketfm.com/show/the-twelve-second-thief/a4cf86f872428811e1c03857732da1b09e6e2d48",
     displayOrder: 5,
+    status: "published",
+  },
+  {
+    id: "the-dead-call-911",
+    title: "The Dead Call 911",
+    genres: ["Supernatural Suspense", "Mystery", "Family Drama"],
+    description:
+      "Evan Hale answers 911 calls for a living. Then his sister calls. Tessa died three years ago, but she says their mother has eleven minutes to live—and warns him not to let her open the front door. Evan abandons his dispatch station and races into a storm. He cannot reach the house before the deadline. His mother is alone, and a stranger is waiting outside. Evan has spent years wishing he could hear Tessa’s voice again. Now he must decide whether to trust it, guide his mother through a danger he cannot see, and face the possibility that the night Tessa died was only the beginning.",
+    coverImage: "/images/the-dead-call-911.png",
+    coverAlt:
+      "Cover art for The Dead Call 911: a hand holds a cracked phone showing an incoming call from Tessa Hale, with a storm-lit house in the background.",
+    displayOrder: 3,
     status: "published",
   },
 ];
